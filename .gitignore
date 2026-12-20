@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.out
+
+# Generated datasets
+datasets/
+*.log
+
+# Personal Claude settings
+.claude/*
+CLAUDE.local.md
+CLAUDE.md
+
+# Secrets
+.env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/
+
+# Personal documentation folder
+docs/*
