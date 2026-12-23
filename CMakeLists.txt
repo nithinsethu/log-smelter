@@ -5,7 +5,7 @@ project(LogSmelter LANGUAGES CXX)
 
 add_executable(logsmelter)
 
-target_sources(logsmelter PRIVATE main.cpp)
+target_sources(logsmelter PRIVATE src/main.cpp)
 
 target_compile_features(logsmelter PRIVATE cxx_std_20)
 
